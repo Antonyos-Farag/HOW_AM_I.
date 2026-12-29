@@ -1,6 +1,6 @@
 const FULL_MARKDOWN = `## 1. Academic Background
 
-I am an undergraduate student in Computer Science and Information Technology at Helwan National University in Egypt, specializing in Robotics Software Engineering. My academic background combines computer science, robotics, intelligent systems, automation, and artificial intelligence.
+I am an undergraduate student in Computer Science and Information Technology at Helwan National University in Egypt, specializing in Robotics Software Engineering, in my third year (2024-2028 expected). Based in Giza, Egypt. Languages: Arabic (native), English (upper-intermediate). My academic background combines computer science, robotics, intelligent systems, automation, and artificial intelligence.
 
 My university studies cover a broad range of technical subjects, including:
 
@@ -53,10 +53,11 @@ I have completed cybersecurity training and hands-on learning programs, includin
 
 - **NTI/ITIDA Network Security training**, consisting of 90 hours of technical training and 30 hours of soft skills and freelancing training, with a final grade of **99.5%**.
 - **Cisco CyberOps Associate training** through NTI and Cisco Networking Academy, with a score of **92/100**.
-- **Huawei HCIA-AI V4.0 training**.
-- **TIPS Hindawi: Red Teaming Training** — two months, final project presented and passed.
-- **TryHackMe Pre Security**, **Cyber Security 101**, **SOC Level 1**, **SOC Level 2** and **Advanced Endpoint Investigations** — all completed, with the profile in the top 1% globally.
-- **DeepLearning.AI / Stanford Online**: Supervised Machine Learning — Regression and Classification, and Calculus for Machine Learning and Data Science.
+- **Huawei HCIA-AI V4.0** — Certificate of Completion, May 4, 2026.
+- **Edrak For AI (TIPS Hindawi): Professional Penetration Testing Internship** — 90 hours, Sep 18 – Nov 5, 2026, final project presented and passed.
+- **Cisco Learn-A-Thon 2026** — Learner Achievement Award, Mar 12, 2026.
+- **TryHackMe Pre Security**, **Security 101**, **SOC Level 1**, **SOC Level 2** and **Advanced Endpoint Investigations** — all completed, with the profile in the top 1% globally (~rank 6,000).
+- **DeepLearning.AI / Stanford Online**: Machine Learning Specialization (3 courses, Nov 24, 2026), Neural Networks and Deep Learning (Dec 7, 2026), and Calculus for Machine Learning and Data Science (Oct 2026).
 - **DataCamp**: Python, beginner and intermediate levels.
 
 My practical learning has included security monitoring, packet and traffic analysis, threat hunting, incident investigation, endpoint forensics, web security, and adversary techniques.
@@ -71,27 +72,13 @@ I am also developing my understanding of detection engineering, Windows event an
 
 I have worked with or studied the following tools and technologies through training and practical exercises:
 
-- Elastic Stack, including Elasticsearch and Kibana
-- Elastic Agent, Fleet, and Fleet Server
-- Splunk
-- Wazuh
-- Wireshark
-- Sysmon and Winlogbeat
-- FortiGate
-- Cisco Packet Tracer
-- Burp Suite
-- SQLMap
-- Hydra
-- Gobuster
-- Nmap
-- Volatility
-- Snort and Zeek
-- Kali Linux
-- Python, Java and C
-- Git
-- Windows and Windows Server
-- Linux environments, including Ubuntu and Debian
-- VMware and Cisco Packet Tracer
+- **Programming:** Python, Java, C, Bash, HTML, CSS — object-oriented programming
+- **SIEM & log analysis:** Elastic Stack (Elasticsearch, Kibana, Logstash, Fleet Server, Elastic Agent), Splunk (SPL), Wazuh; Sysmon, Winlogbeat, Windows event logs
+- **Network security:** Wireshark, NetworkMiner, Snort, Zeek, Zui, Nmap, FortiGate (lab), Cisco Packet Tracer — VLANs and inter-VLAN routing
+- **SOC & security testing (training labs):** alert triage, log monitoring, phishing analysis, malware detection, incident response lifecycle; MITRE ATT&CK, Cyber Kill Chain, Pyramid of Pain; MISP, OpenCTI, CyberChef; Burp Suite, SQLMap, Hydra, Gobuster, Kali Linux; log analysis across Active Directory, Microsoft 365 / Entra ID and AWS
+- **Detection & DFIR (training labs):** Sigma, YARA, Osquery, Atomic Red Team; Volatility, KAPE, The Sleuth Kit, Autopsy, EZ Tools, ALEAPP, CAPA, REMnux, FlareVM — disk and memory analysis, timeline reconstruction, persistence hunting, file carving (NTFS, FAT32, EXT, MBR/GPT)
+- **AI/ML:** scikit-learn, pandas, NumPy, PyTorch
+- **Systems & tools:** Windows 10, Windows Server 2016, Linux (Debian, Ubuntu), VMware, Git, GitHub
 
 I led a team of five on a SOC lab involving an Ubuntu-based Elastic environment, Windows endpoints, Windows Server, Sysmon, Winlogbeat, and FortiGate, and presented the result to doctors and instructors.
 
@@ -119,6 +106,8 @@ My interests include:
 - Computer Vision
 - Natural Language Processing
 - Intelligent and autonomous systems
+
+In applied projects I have built a surge-pricing regressor (SVR, R² 0.9724 on 71,499 Kaggle rows — my part: preprocessing and the SVR model) and contributed the BiMamba1 (Mamba 1) model and its BLEU/chrF/TER evaluation to an Arabic-to-English neural machine translation comparison against a Transformer.
 
 I do not want to treat AI as simply a collection of libraries or ready-made models. I want to understand the mathematics, algorithms, assumptions, and mechanisms behind the models I use.
 
@@ -240,10 +229,11 @@ const AI_PROMPT_CONTEXT = `# User Profile: Antonyos Farag Mansour
 - **Completed Training & Programs:**
   - NTI/ITIDA Network Security training (90h technical + 30h soft skills/freelancing) — Final Grade: 99.5%
   - Cisco CyberOps Associate training (NTI & Cisco Networking Academy) — Score: 92/100
-  - Huawei HCIA-AI V4.0 training
-  - TIPS Hindawi: Red Teaming Training (2 months, final project presented and passed)
-  - TryHackMe: Pre Security, Cyber Security 101, SOC Level 1, SOC Level 2, Advanced Endpoint Investigations
-  - DeepLearning.AI / Stanford Online: Supervised Machine Learning (Regression and Classification); Calculus for Machine Learning and Data Science
+  - Huawei HCIA-AI V4.0 — Certificate of Completion, May 4, 2026
+  - Edrak For AI (TIPS Hindawi): Professional Penetration Testing Internship (90 hours, Sep 18 – Nov 5, 2026, final project presented and passed)
+  - Cisco Learn-A-Thon 2026: Learner Achievement Award (Mar 12, 2026)
+  - TryHackMe: Pre Security, Security 101, SOC Level 1, SOC Level 2, Advanced Endpoint Investigations — Top 1% globally (~rank 6,000)
+  - DeepLearning.AI / Stanford Online: Machine Learning Specialization (3 courses, Nov 24, 2026); Neural Networks and Deep Learning (Dec 7, 2026); Calculus for Machine Learning and Data Science (Oct 2026)
   - DataCamp: Python (Beginner, Intermediate)
 - **Tools & Lab Experience:**
   - Elastic Stack (Elasticsearch, Kibana, Elastic Agent, Fleet, Fleet Server), Splunk, Wazuh
@@ -267,7 +257,7 @@ const AI_PROMPT_CONTEXT = `# User Profile: Antonyos Farag Mansour
 8. For career advice, evaluate opportunities realistically against my undergraduate status, actual experience, current skills, and eligibility requirements.
 9. Avoid inventing qualifications, professional experience, completed courses, or technical abilities. Avoid exaggerated claims, unnecessary motivational language, or superficial explanations.
 10. Help me connect concepts across cybersecurity, AI, robotics, networking, operating systems, and intelligent systems whenever those connections are relevant.
-11. Never describe a team project as solo work. Credit lines are part of the content: Elastic SIEM lab (team of five, led by me), ChessBot (fork of XxPhotonguyxX/ChessBot, my part was alpha-beta pruning and the GUI), Bug Tracker System (services and backend), SRTF simulator (scheduling algorithm), Linux terminal app (documentation and build).`;
+11. Never describe a team project as solo work. Credit lines are part of the content: Elastic SIEM lab (team of five, led by me), ChessBot (fork of XxPhotonguyxX/ChessBot, my part was alpha-beta pruning and the GUI), Bug Tracker System (user roles & screenshot attachments, services/backend layer), SRTF simulator (scheduling algorithm), Linux terminal app (documentation and build), Surge Pricing Prediction (preprocessing and the SVR model; R² 0.9724), Arabic-to-English NMT (BiMamba1/Mamba 1 model and BLEU/chrF/TER evaluation).`;
 
 const LAB_DETAILS = {
   elastic:

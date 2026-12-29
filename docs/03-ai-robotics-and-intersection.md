@@ -26,6 +26,17 @@ I do not want to treat AI as simply a collection of libraries or ready-made mode
 
 ---
 
+## 🧪 Applied ML Projects
+
+| Project | Stack | Result / My part |
+| :--- | :--- | :--- |
+| **Surge Pricing Prediction** *(team project)* | Python, scikit-learn, pandas, NumPy | SVR reached **R² 0.9724, RMSE 0.0245** on a time-based test split (71,499 Kaggle rows; 97.49% of predictions within 5%). **My part: preprocessing and the SVR model.** [Repository →](https://github.com/Antonyos-Farag/ML--project--SVR-decision_tree-linear_regression) |
+| **Arabic-to-English Neural Machine Translation** *(team project)* | Python, PyTorch | Transformer compared against three Mamba variants with a shared tokenizer and data split. **My part: the BiMamba1 (Mamba 1) model and its evaluation (BLEU, chrF, TER).** [Repository →](https://github.com/Antonyos-Farag/arabic-english-Transformer-Mamba1-2-3) |
+
+Topics exercised across coursework and projects: regression, classification, decision trees, clustering, anomaly detection, recommender systems, reinforcement learning, neural networks, adversarial search (minimax, alpha-beta pruning), and calculus for ML.
+
+---
+
 ## 🔗 Long-Term Vision: The Intersection of AI, Robotics & Cybersecurity
 
 <div align="center">
@@ -43,7 +54,7 @@ I do not want to treat AI as simply a collection of libraries or ready-made mode
 One of my main long-term interests is the intersection of AI and cybersecurity:
 
 - **🎓 Academic Foundation (Robotics Software & CS):** Intelligent systems, algorithms, automation, sensors/actuators, and autonomous technologies.
-- **📐 Coursework behind the AI/ML row:** Supervised Machine Learning (Regression and Classification) and Calculus for Machine Learning and Data Science, DeepLearning.AI / Stanford Online.
+- **📐 Coursework behind the AI/ML row:** Machine Learning Specialization (3 courses, Nov 24, 2026), Neural Networks and Deep Learning (Dec 7, 2026), and Calculus for Machine Learning and Data Science (Oct 2026), DeepLearning.AI / Stanford Online.
 - **🛡️ Practical Foundation (Cybersecurity):** Networks, operating systems, security monitoring, endpoint investigation, and adversary behavior.
 
 ### 🔭 Future Exploration Areas

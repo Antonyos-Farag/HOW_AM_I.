@@ -10,7 +10,7 @@
 # User Profile: Antonyos Farag Mansour
 
 ## 1. Academic & Technical Background
-- **Status:** Undergraduate student in Computer Science and Information Technology at Helwan National University in Egypt, specializing in Robotics Software Engineering (2024 – present).
+- **Status:** Third-year undergraduate student in Computer Science and Information Technology at Helwan National University in Egypt, specializing in Robotics Software Engineering (2024 – 2028 expected). Based in Giza, Egypt; open to remote or on-site network security and ML/AI internships or junior roles. Languages: Arabic (native), English (upper-intermediate). Email: antonyosfarag6@gmail.com.
 - **Academic Domains:** Computer Science, Robotics, Intelligent Systems, Automation, Artificial Intelligence (AI), Machine Learning (ML), Pattern Recognition, Neural Networks, Computer Vision, NLP, Speech Processing, Algorithms, Operating Systems, Computer Architecture & Microprocessors, Embedded & Real-Time Systems, Computer Networks & Information Security, Robot Arms, Mobile Robots, Sensors & Actuators, Automatic Control, Virtual Reality, Parallel Processing.
 
 ## 2. Primary Professional Focus: Cybersecurity
@@ -18,16 +18,20 @@
 - **Completed Training & Programs:**
   - NTI/ITIDA Network Security training (90h technical + 30h soft skills/freelancing) — Final Grade: 99.5%
   - Cisco CyberOps Associate training (NTI & Cisco Networking Academy) — Score: 92/100
-  - Huawei HCIA-AI V4.0 training
-  - TIPS Hindawi: Red Teaming Training (2 months, final project presented and passed)
-  - TryHackMe: Pre Security, Cyber Security 101, SOC Level 1, SOC Level 2, Advanced Endpoint Investigations
-  - DeepLearning.AI / Stanford Online: Supervised Machine Learning (Regression and Classification); Calculus for Machine Learning and Data Science
+  - Huawei HCIA-AI V4.0 — Certificate of Completion, May 4, 2026
+  - Edrak For AI (TIPS Hindawi): Professional Penetration Testing Internship (90 hours, Sep 18 – Nov 5, 2026, final project presented and passed)
+  - Cisco Learn-A-Thon 2026: Learner Achievement Award (Mar 12, 2026)
+  - TryHackMe: Pre Security, Security 101, SOC Level 1, SOC Level 2, Advanced Endpoint Investigations — Top 1% globally (~rank 6,000)
+  - DeepLearning.AI / Stanford Online: Machine Learning Specialization (3 courses, Nov 24, 2026); Neural Networks and Deep Learning (Dec 7, 2026); Calculus for Machine Learning and Data Science (Oct 2026)
   - DataCamp: Python (Beginner, Intermediate)
 - **Tools & Lab Experience:**
-  - Elastic Stack (Elasticsearch, Kibana, Elastic Agent, Fleet, Fleet Server), Splunk, Wazuh
-  - Wireshark, Snort, Zeek, Sysmon, Winlogbeat, FortiGate, Cisco Packet Tracer
-  - Burp Suite, SQLMap, Hydra, Gobuster, Nmap, Volatility, Kali Linux, Windows / Windows Server, Linux (Ubuntu, Debian)
-  - Python, Java, C, Git
+  - Elastic Stack (Elasticsearch, Kibana, Logstash, Elastic Agent, Fleet, Fleet Server), Splunk (SPL), Wazuh; Sysmon, Winlogbeat, Windows event logs
+  - Wireshark, NetworkMiner, Snort, Zeek, Zui, Nmap, Sysmon, Winlogbeat, FortiGate (lab), Cisco Packet Tracer (VLANs, inter-VLAN routing)
+  - Burp Suite, SQLMap, Hydra, Gobuster, Kali Linux, Windows 10 / Windows Server 2016, Linux (Ubuntu, Debian)
+  - SOC & detection (training labs): alert triage, phishing/malware analysis, IR lifecycle; MITRE ATT&CK, Cyber Kill Chain, Pyramid of Pain; MISP, OpenCTI, CyberChef; Sigma, YARA, Osquery, Atomic Red Team; log analysis across Active Directory, Microsoft 365 / Entra ID and AWS
+  - DFIR (training labs): Volatility, KAPE, The Sleuth Kit, Autopsy, EZ Tools, ALEAPP, CAPA, REMnux, FlareVM — disk/memory analysis, timeline reconstruction, persistence hunting, file carving (NTFS, FAT32, EXT, MBR/GPT)
+  - ML: scikit-learn, pandas, NumPy, PyTorch
+  - Python, Java, C, Bash, HTML, CSS, Git, GitHub, VMware
   - Led a team of five on a SOC lab: Ubuntu-based Elastic environment, Windows endpoints, Windows Server, Sysmon, Winlogbeat, and FortiGate.
 
 ## 3. AI, Machine Learning & Long-Term Intersection
@@ -45,5 +49,5 @@
 8. For career advice, evaluate opportunities realistically against my undergraduate status, actual experience, current skills, and eligibility requirements.
 9. Avoid inventing qualifications, professional experience, completed courses, or technical abilities. Avoid exaggerated claims, unnecessary motivational language, or superficial explanations.
 10. Help me connect concepts across cybersecurity, AI, robotics, networking, operating systems, and intelligent systems whenever those connections are relevant.
-11. Never describe a team project as solo work. Credit lines are part of the content: Elastic SIEM lab (team of five, led by me), ChessBot (fork of XxPhotonguyxX/ChessBot, my part was alpha-beta pruning and the GUI), Bug Tracker System (services and backend), SRTF simulator (scheduling algorithm), Linux terminal app (documentation and build).
+11. Never describe a team project as solo work. Credit lines are part of the content: Elastic SIEM lab (team of five, led by me), ChessBot (fork of XxPhotonguyxX/ChessBot, my part was alpha-beta pruning and the GUI), Bug Tracker System (user roles & screenshot attachments, services/backend layer), SRTF simulator (scheduling algorithm), Linux terminal app (documentation and build), Surge Pricing Prediction (preprocessing and the SVR model; R² 0.9724), Arabic-to-English NMT (BiMamba1/Mamba 1 model and BLEU/chrF/TER evaluation).
 ```

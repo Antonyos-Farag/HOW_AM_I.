@@ -10,12 +10,29 @@
 
 <br />
 
-<!-- Quick links: one row, one colour family, no emoji -->
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonyos_Farag-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antonyos-farag-9560b6341)
 [![GitHub](https://img.shields.io/badge/GitHub-Antonyos--Farag-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Antonyos-Farag)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_1%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/AntonyosFarag)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_1%25_%C2%B7_~6000-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/AntonyosFarag)
 [![Email](https://img.shields.io/badge/Email-antonyosfarag6@gmail.com-0d8a78?style=for-the-badge&logo=gmail&logoColor=white)](mailto:antonyosfarag6@gmail.com)
+[![Download CV](https://img.shields.io/badge/Download_CV-PDF-e11d48?style=for-the-badge)](./Antonyos_Farag_CV.pdf)
+
+<p>
+<strong>Robotics Software Engineering student @ Helwan National University</strong><br />
+Network Security &nbsp;·&nbsp; Machine Learning &amp; Deep Learning &nbsp;·&nbsp; Blue Team / SOC
+</p>
+
+<p>
+📍 Giza, Egypt &nbsp;·&nbsp; 🎓 Third year — B.Sc. Computer Science &amp; IT, 2024–2028 (expected) &nbsp;·&nbsp; 💼 Open to network security &amp; ML/AI internships / junior roles — remote or on-site
+</p>
+
+<p>
+<a href="#featured-projects"><b>Featured projects</b></a> ·
+<a href="#skills"><b>Skills</b></a> ·
+<a href="#certifications--training"><b>Certifications</b></a> ·
+<a href="#write-ups"><b>Write-ups</b></a> ·
+<a href="#contact"><b>Contact</b></a> ·
+<a href="#the-long-version"><b>The long version ↓</b></a>
+</p>
 
 </div>
 
@@ -23,17 +40,22 @@
 
 ## About
 
-I am a Computer Science & IT student at **Helwan National University**, specializing in **Robotics Software Engineering**, since 2024. Most of my practical work is on the defensive side of security — SOC operations, SIEM, log analysis and endpoint investigation — and I am building the mathematical foundations of machine learning alongside it.
+I am a third-year Computer Science & IT student at **Helwan National University** (2024–2028 expected), specializing in **Robotics Software Engineering**, focused on **network security**, **machine learning & deep learning**, and blue-team work. I led a team of five building an **Elastic Stack SIEM lab** for Windows and FortiGate telemetry, and documented a Splunk investigation of **12,256 log events**.
 
-I like systems where the hard part is understanding what is actually happening: a log pipeline that silently drops events, a search algorithm that wins one ply earlier, a robot arm that overshoots. The current goal is an internship in **SOC / defensive security**, **AI/ML**, or **robotics software**, on-site or remote.
+I like systems where the hard part is understanding what is actually happening: a log pipeline that silently drops events, a search algorithm that wins one ply earlier, a robot arm that overshoots. I build the mathematics underneath the models rather than treating AI as a library call, and I practice enough offensive security in labs to know exactly what a defender is up against.
 
-I do not publish scores I did not receive, ratings I cannot verify, or work I did not do. Where a project was a team effort, the card says so and says which part was mine.
+I do not publish scores I did not receive, or work I did not do. Where a project was a team effort, the card says so and says which part was mine.
 
-### What I'm into
+### At a glance
 
-| **Robotics Software** | **Cybersecurity** | **AI & Machine Learning** |
-| :-: | :-: | :-: |
-| Control, sensors, embedded systems, and the software that sits between a model of the world and a motor. | SOC operations, SIEM pipelines, log analysis, endpoint forensics, detection engineering — the defender's side, with enough offensive practice to know what is being defended against. | Regression to neural networks, with the calculus and linear algebra underneath them rather than a library call on top. |
+| | |
+| :--- | :--- |
+| 🎓 **Education** | B.Sc. Computer Science & Information Technology — Robotics Software Engineering, Helwan National University, Giza (2024–2028 expected) |
+| 🛡️ **Security focus** | SOC operations, SIEM & log analysis, network security, DFIR, detection engineering |
+| 🤖 **AI / ML** | Python, scikit-learn, PyTorch — from regression and SVR to neural machine translation (Transformer vs. Mamba) |
+| 🏆 **TryHackMe** | Top 1% globally (~rank 6,000) · Pre Security, Security 101, SOC Levels 1–2, Advanced Endpoint Investigations |
+| 🌍 **Languages** | Arabic (native) · English (upper-intermediate) |
+| 📫 **Contact** | Giza, Egypt · antonyosfarag6@gmail.com · +20 150 778 6552 |
 
 ---
 
@@ -43,15 +65,43 @@ I do not publish scores I did not receive, ratings I cannot verify, or work I di
 <tr>
 <td width="50%" valign="top">
 
-### Elastic SIEM Lab
+### Elastic SIEM & Network Security Monitoring Lab
 
-Ubuntu-hosted Elastic Stack collecting Windows (Sysmon + Winlogbeat) and FortiGate (syslog via Logstash) telemetry, with Nmap and Hydra exercises run from Kali in an isolated lab.
+Ubuntu-hosted Elastic Stack centralizing Windows and FortiGate telemetry — Sysmon + Winlogbeat on Windows 10 / Server 2016, FortiGate syslog through Logstash — with Nmap reconnaissance and Hydra SMB exercises run from Kali in an isolated lab.
 
-`Elasticsearch` `Kibana` `Logstash` `Sysmon` `FortiGate` `Kali`
+`Elasticsearch` `Kibana` `Logstash` `Fleet` `Sysmon` `FortiGate` `Kali`
 
-**Team of 5 — I led it** and presented the result to doctors and instructors.
+**Team of 5 — I led it**, and presented the lab to doctors and instructors.
 
 [**Repository →**](https://github.com/Antonyos-Farag/Elastic-SIEM-Network-Security-Monitoring-Lab)
+
+</td>
+<td width="50%" valign="top">
+
+### Surge Pricing Prediction
+
+Ride-hailing surge-price regression on **71,499 Kaggle rows**: an SVR model reached **R² 0.9724** and **RMSE 0.0245** on a time-based test split (linear regression: R² 0.8919), with **97.49% of predictions within 5%**.
+
+`Python` `scikit-learn` `pandas` `NumPy` `SVR`
+
+**Team project. My part: preprocessing and the SVR model.**
+
+[**Repository →**](https://github.com/Antonyos-Farag/ML--project--SVR-decision_tree-linear_regression)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Arabic-to-English Neural Machine Translation
+
+Compares a **Transformer** against three Mamba variants on Arabic→English translation, with a shared tokenizer and data split. Evaluated with BLEU, chrF and TER.
+
+`Python` `PyTorch` `Mamba` `Transformer` `NLP`
+
+**Team project. My part: the BiMamba1 (Mamba 1) model and its evaluation.**
+
+[**Repository →**](https://github.com/Antonyos-Farag/arabic-english-Transformer-Mamba1-2-3)
 
 </td>
 <td width="50%" valign="top">
@@ -77,16 +127,16 @@ Role-based desktop bug tracker for Tester, Developer, Project Manager and Admin,
 
 `Java 17` `JavaFX 21` `Maven` `SMTP`
 
-**Team course project. My part: the services and backend layer.**
+**Team course project. My part: user roles and screenshot attachments (services/backend layer).**
 
 [**Repository →**](https://github.com/Antonyos-Farag/Bug_tracker_system)
 
 </td>
 <td width="50%" valign="top">
 
-### SRTF CPU Scheduler
+### SRTF CPU Scheduling Simulator
 
-Shortest-Remaining-Time-First simulator that prints a Gantt chart plus waiting, turnaround and response times, with an example set and a unittest suite.
+Shortest-Remaining-Time-First simulator that prints a Gantt chart plus waiting, turnaround and response times, CPU utilization, input validation and a unittest suite.
 
 `Python 3.8+` `Scheduling` `unittest` `MIT`
 
@@ -99,9 +149,20 @@ Shortest-Remaining-Time-First simulator that prints a Gantt chart plus waiting, 
 <tr>
 <td width="50%" valign="top">
 
+### Enterprise Network Design & Simulation
+
+A 24-endpoint hierarchical network in Cisco Packet Tracer: isolated VLANs with inter-VLAN routing through a central router.
+
+`Cisco Packet Tracer` `VLANs` `Inter-VLAN routing`
+
+**Lab design project.**
+
+</td>
+<td width="50%" valign="top">
+
 ### Linux Terminal E-Commerce System
 
-A role-based menu for Admin, Seller and Customer that wraps Linux shell commands, in two builds: the original and an ANSI-themed one.
+A role-based terminal application for Admin, Seller and Customer that uses Linux shell commands for file operations, in two builds: the original and an ANSI-themed one.
 
 `C` `Makefile` `Linux`
 
@@ -110,40 +171,23 @@ A role-based menu for Admin, Seller and Customer that wraps Linux shell commands
 [**Repository →**](https://github.com/Antonyos-Farag/Linux-Terminal-E-Commerce-System-)
 
 </td>
-<td width="50%" valign="top">
-
-### Also worth a look
-
-- **Cisco Packet Tracer network design** — 24 endpoints across VLANs.
-- **Debian home server** — self-hosted services on hardware I maintain.
-- **The AI context block** in this repository, written so assistants stop guessing about my background.
-
-[**All repositories →**](https://github.com/Antonyos-Farag?tab=repositories)
-
-</td>
 </tr>
 </table>
 
----
+**Also worth a look**
 
-## Write-ups
+- **Home Lab Server** — a Debian Linux server deployed from scratch (OS, network and security setup) hosting media and game services.
+- **Windows Incident Response & Forensics** — [lesson-by-lesson write-ups](https://github.com/Antonyos-Farag/-Windows-Incident-Response-Forensics-) covering DFIR concepts, tools and investigations.
+- **Snort (TryHackMe) write-up** — [GitHub](https://github.com/Antonyos-Farag/Snort--THM-Write-up).
+- **The AI context block** in this repository, written so assistants stop guessing about my background.
 
-Four TryHackMe rooms written up with the reasoning, the queries and the evidence, not just the answers:
-
-| Room | Focus | Write-up |
-| :--- | :--- | ---: |
-| **Investigating with Splunk** | Splunk 8.2.6, SPL, nine investigative questions | [Repository&nbsp;→](https://github.com/Antonyos-Farag/Investigating-with-Splunk-THM-write-up) |
-| **Benign** | SOC Level 1: Event ID 4688, two Sigma rules, three SPL detections, IOCs | [Repository&nbsp;→](https://github.com/Antonyos-Farag/Benign_THM_write-up) |
-| **Phishing — Phishmas Greetings** | Advent of Cyber 2025, Day 12: manual triage of six emails | [Repository&nbsp;→](https://github.com/Antonyos-Farag/Phishing---Phishmas-Greetings-write-up) |
-| **Phishing — Merry Clickmas** | Advent of Cyber 2025, Day 2: lookalike login page, captured password reused on a mailbox | [Repository&nbsp;→](https://github.com/Antonyos-Farag/Phishing---Merry-Clickmas-write-up) |
-
-Two templates keep them consistent: a [TryHackMe write-up template](./templates/tryhackme-writeup-template.md) and a [SOC lab experiment template](./templates/soc-lab-experiment-template.md).
+[**All repositories →**](https://github.com/Antonyos-Farag?tab=repositories)
 
 ---
 
 ## Skills
 
-Tools I have actually used in a lab, a project or a room. No proficiency bars, because they would be guesses.
+Tools I have actually used in a lab, a project or a room. No proficiency bars, because they would be guesses. Items marked *(training labs)* come from structured training and lab exercises rather than production work.
 
 <div align="center">
 
@@ -155,45 +199,80 @@ Tools I have actually used in a lab, a project or a room. No proficiency bars, b
 
 </div>
 
-**Security** — Elastic Stack (Elasticsearch, Kibana, Elastic Agent, Fleet, Fleet Server), Splunk, Wazuh, Wireshark, Snort, Zeek, Sysmon, Winlogbeat, FortiGate, Sigma, MITRE ATT&CK, Nmap, Burp Suite, SQLMap, Hydra, Gobuster, Volatility, Kali Linux.
-**Engineering** — Python, Java, C, Git, Linux and Windows Server administration, VMware, Cisco Packet Tracer.
+| Area | Tools & topics |
+| :--- | :--- |
+| **Programming** | Python · Java · C · Bash · HTML · CSS — object-oriented programming |
+| **AI & Machine Learning** *(coursework, training, projects)* | scikit-learn · pandas · NumPy · PyTorch — regression, classification, decision trees, clustering, anomaly detection, recommender systems, reinforcement learning, neural networks, adversarial search (minimax, alpha-beta pruning), calculus for ML |
+| **SIEM & Log Analysis** | Elastic Stack (Elasticsearch, Kibana, Logstash, Fleet Server, Elastic Agent) · Splunk (SPL) · Wazuh — Sysmon, Winlogbeat, Windows event logs |
+| **Network Security** | Wireshark · NetworkMiner · Snort · Zeek · Zui · Nmap · FortiGate (lab) · Cisco Packet Tracer — VLANs, inter-VLAN routing |
+| **SOC & Security Testing** *(training labs)* | Alert triage, log monitoring, phishing analysis, malware detection, incident response lifecycle — MITRE ATT&CK, Cyber Kill Chain, Pyramid of Pain, MISP, OpenCTI, CyberChef · Burp Suite, SQLMap, Hydra, Gobuster, Kali Linux — reconnaissance, web & API security, vulnerability assessment, cryptography · log analysis across Active Directory, Microsoft 365 / Entra ID and AWS |
+| **Detection & DFIR** *(training labs)* | Sigma · YARA · Osquery · Atomic Red Team (adversary emulation) — Volatility, KAPE, The Sleuth Kit, Autopsy, EZ Tools, ALEAPP, CAPA, REMnux, FlareVM — disk & memory analysis, timeline reconstruction, persistence hunting, file carving (NTFS, FAT32, EXT, MBR/GPT) |
+| **Systems & Tools** | Windows 10 · Windows Server 2016 · Linux (Debian, Ubuntu) · VMware · Git · GitHub |
 
 ---
 
 ## Certifications & Training
 
-| Provider | Program | Status |
+| Provider | Program | Date / Outcome |
 | :--- | :--- | :--- |
-| **NTI / ITIDA** | Network Security — 90 h technical + 30 h soft skills & freelancing | **Completed — 99.5%** |
-| **Cisco Networking Academy** | CyberOps Associate | **Completed — 92/100** |
-| **Huawei** | HCIA-AI V4.0 | **Completed** |
-| **TIPS Hindawi** | TIPS Hindawi: Red Teaming Training — 2 months, final project presented and passed | **Completed** |
-| **TryHackMe** | Pre Security | **Completed** |
-| **TryHackMe** | Cyber Security 101 | **Completed** |
-| **TryHackMe** | SOC Level 1 | **Completed** |
-| **TryHackMe** | SOC Level 2 | **Completed** |
-| **TryHackMe** | Advanced Endpoint Investigations | **Completed** |
-| **DeepLearning.AI / Stanford Online** | Supervised Machine Learning: Regression and Classification | **Completed** |
-| **DeepLearning.AI / Stanford Online** | Calculus for Machine Learning and Data Science | **Completed** |
+| **Edrak For AI (TIPS Hindawi)** | Professional Penetration Testing Internship — 90 hours | **Sep 18 – Nov 5, 2026 · Completed** |
+| **DeepLearning.AI** | Neural Networks and Deep Learning | **Dec 7, 2026** |
+| **DeepLearning.AI / Stanford Online** | Machine Learning Specialization (3 courses) | **Nov 24, 2026** |
+| **DeepLearning.AI** | Calculus for Machine Learning and Data Science | **Oct 2026** |
+| **Huawei ICT Academy** | HCIA-AI V4.0 — Certificate of Completion | **May 4, 2026** |
+| **Cisco** | Learn-A-Thon 2026 — Learner Achievement Award | **Mar 12, 2026** |
+| **NTI / ITIDA** | Network Security — 90 h technical + 30 h soft skills & freelancing | **99.5%** |
+| **Cisco Networking Academy** | CyberOps Associate (course certificate) | **92/100** |
+| **TryHackMe** | Pre Security · Security 101 · SOC Level 1 · SOC Level 2 · Advanced Endpoint Investigations | **Top 1% globally (~rank 6,000)** |
 | **DataCamp** | Python — Beginner and Intermediate | **Completed** |
 
 Verification links for the Cisco, NTI, Huawei and DeepLearning.AI credentials are not published yet. When they are, they will be added here rather than replaced with a badge that claims more than the certificate does.
 
 ---
 
+## Write-ups
+
+Four TryHackMe rooms written up with the reasoning, the queries and the evidence, not just the answers:
+
+| Room | Focus | Write-up |
+| :--- | :--- | ---: |
+| **Investigating with Splunk** | Splunk 8.2.6, SPL — a Windows host compromise reconstructed from 12,256 log events | [Repository&nbsp;→](https://github.com/Antonyos-Farag/Investigating-with-Splunk-THM-write-up) |
+| **Benign** | SOC Level 1: Event ID 4688, two Sigma rules, three SPL detections, IOCs | [Repository&nbsp;→](https://github.com/Antonyos-Farag/Benign_THM_write-up) |
+| **Phishing — Phishmas Greetings** | Advent of Cyber 2025, Day 12: manual triage of six suspicious emails | [Repository&nbsp;→](https://github.com/Antonyos-Farag/Phishing---Phishmas-Greetings-write-up) |
+| **Phishing — Merry Clickmas** | Advent of Cyber 2025, Day 2: lookalike login page, captured password reused on a mailbox | [Repository&nbsp;→](https://github.com/Antonyos-Farag/Phishing---Merry-Clickmas-write-up) |
+
+Two templates keep them consistent: a [TryHackMe write-up template](./templates/tryhackme-writeup-template.md) and a [SOC lab experiment template](./templates/soc-lab-experiment-template.md).
+
+---
+
 ## A Few Honest Numbers
 
-<div align="center">
+| Metric | Count |
+| :--- | :---: |
+| Public repositories on GitHub *(verified Dec 29, 2026)* | **15** |
+| Projects documented above | **9** |
+| Selected TryHackMe write-ups | **4** |
+| TryHackMe learning paths completed | **5** |
+| TryHackMe global rank | **Top 1% (~6,000)** |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img src="./assets/stats-dark.svg" alt="Counts read on 2026-11-11: 16 public repositories, 5 TryHackMe paths, TryHackMe global rank top 1 percent, 5 projects, 4 write-ups." width="100%" />
-</picture>
+No third-party GitHub widgets here — every number above can be checked from this page's own links.
 
-</div>
+---
 
-The GitHub card is drawn from a local SVG on purpose: no third-party widget can fail here, because there is no third-party widget.
+## Contact
+
+Open to **network security** and **ML/AI** internships or junior roles, remote or on-site. Fastest reply: email or LinkedIn.
+
+| Channel | Details |
+| :--- | :--- |
+| 📧 **Email** | [antonyosfarag6@gmail.com](mailto:antonyosfarag6@gmail.com) |
+| 📱 **Phone** | [+20 150 778 6552](tel:+201507786552) |
+| 💼 **LinkedIn** | [linkedin.com/in/antonyos-farag-9560b6341](https://www.linkedin.com/in/antonyos-farag-9560b6341) |
+| 🐙 **GitHub** | [github.com/Antonyos-Farag](https://github.com/Antonyos-Farag) |
+| 🥷 **TryHackMe** | [tryhackme.com/p/AntonyosFarag](https://tryhackme.com/p/AntonyosFarag) — Top 1% globally |
+| 📄 **CV (PDF)** | [Download Antonyos_Farag_CV.pdf](./Antonyos_Farag_CV.pdf) |
+| 📍 **Location** | Giza, Egypt — open to remote or on-site |
+| 🌍 **Languages** | Arabic (native) · English (upper-intermediate) |
 
 ---
 
@@ -205,7 +284,7 @@ The GitHub card is drawn from a local SVG on purpose: no third-party widget can 
 | :--- | :--- | :---: |
 | **🎓 Academic Program** | Undergraduate in **Computer Science & Information Technology** at **Helwan National University (Egypt)** — specializing in **Robotics Software Engineering**, 2024 to present | Ongoing degree |
 | **🛡️ Primary Career Focus** | **Cybersecurity** — SOC Operations, SOC Analyst/Engineer, Threat Hunting, Incident Response, DFIR, Detection Engineering | Primary direction |
-| **🏅 Completed Training** | **NTI/ITIDA Network Security (99.5%)** · **Cisco CyberOps Associate (92/100)** · **Huawei HCIA-AI V4.0** · **TIPS Hindawi: Red Teaming Training** · **TryHackMe Pre Security, Cyber Security 101, SOC Level 1, SOC Level 2, Advanced Endpoint Investigations** · **DeepLearning.AI / Stanford Online ML and Calculus courses** · **DataCamp Python** | Completed |
+| **🏅 Completed Training** | **NTI/ITIDA Network Security (99.5%)** · **Cisco CyberOps Associate (92/100)** · **Huawei HCIA-AI V4.0** · **Edrak For AI (TIPS Hindawi): Professional Penetration Testing Internship (90h)** · **TryHackMe Pre Security, Security 101, SOC Level 1, SOC Level 2, Advanced Endpoint Investigations** · **DeepLearning.AI / Stanford Online ML Specialization, Neural Networks and Deep Learning & Calculus courses · Cisco Learn-A-Thon 2026 Learner Achievement Award** · **DataCamp Python** | Completed |
 | **🖧 Hands-On SOC Lab** | Multi-node lab: **Ubuntu Elastic Stack (Elasticsearch, Kibana, Fleet/Fleet Server)** + **Windows Server & Endpoints** + **Sysmon & Winlogbeat** + **FortiGate** — team of five, led by me | Active practice |
 | **📐 AI & ML Approach** | Progressive mathematical & algorithmic foundations (**Calculus, Linear Algebra, Optimization, Gradient Descent, Regression, Classification, Neural Networks**) | Building foundations |
 | **🚀 Long-Term Horizon** | **AI Security**, ML for Security Analytics & Anomaly Detection, Adversarial ML, and Security of Autonomous & Robotic Systems | Future exploration |
@@ -259,7 +338,7 @@ Path names and room counts are on [TryHackMe](https://tryhackme.com/p/AntonyosFa
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/training-widget-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/training-widget-light.svg" />
-  <img src="./assets/training-widget-dark.svg" alt="Six completed programs: NTI/ITIDA Network Security 99.5%, Cisco CyberOps Associate 92/100, Huawei HCIA-AI V4.0, TIPS Hindawi Red Teaming Training, TryHackMe SOC Level 2, TryHackMe Advanced Endpoint Investigations." width="100%" />
+  <img src="./assets/training-widget-dark.svg" alt="Six completed programs: NTI/ITIDA Network Security 99.5%, Cisco CyberOps Associate 92/100, Huawei HCIA-AI V4.0, Edrak For AI (TIPS Hindawi) Professional Penetration Testing Internship, TryHackMe SOC Level 2, TryHackMe Advanced Endpoint Investigations." width="100%" />
 </picture>
 
 </div>
@@ -275,9 +354,10 @@ Path names and room counts are on [TryHackMe](https://tryhackme.com/p/AntonyosFa
 | **03** | **Huawei HCIA-AI V4.0 Training** | Huawei | Artificial intelligence foundations: machine learning concepts, and the AI landscape the certification covers | **Completed** |
 | **04** | **TryHackMe SOC Level 2** | TryHackMe | SIEM monitoring, log analysis, alert triage, threat hunting, detection engineering & IR workflows | **Completed** |
 | **05** | **TryHackMe Advanced Endpoint Investigations** | TryHackMe | Deep endpoint forensics across file systems, memory, disk images, and multi-OS artifacts | **Completed** |
-| **06** | **TIPS Hindawi: Red Teaming Training** | TIPS Hindawi | **2 months** of red teaming: offensive methodology, and a final project presented and passed | **Completed** |
+| **06** | **Edrak For AI (TIPS Hindawi): Professional Penetration Testing Internship** | Edrak For AI (TIPS Hindawi) | **90 hours, Sep 18 – Nov 5, 2026**: penetration testing methodology, with a final project presented and passed | **Completed** |
+| **07** | **Cisco Learn-A-Thon 2026** | Cisco | Learner Achievement Award | **Mar 12, 2026** |
 
-Between them, the TryHackMe paths **Pre Security**, **Cyber Security 101**, **SOC Level 1**, **SOC Level 2** and **Advanced Endpoint Investigations** are all complete, and the profile sits in the **top 1%** globally. Beyond security, the DeepLearning.AI / Stanford Online courses in supervised machine learning and in calculus for machine learning, plus DataCamp's beginner and intermediate Python, are complete as well.
+Between them, the TryHackMe paths **Pre Security**, **Security 101**, **SOC Level 1**, **SOC Level 2** and **Advanced Endpoint Investigations** are all complete, and the profile sits in the **top 1%** globally (~rank 6,000). Beyond security, the DeepLearning.AI / Stanford Online courses in supervised machine learning and in calculus for machine learning, plus DataCamp's beginner and intermediate Python, are complete as well.
 
 ### 🔬 Practical Learning & Deep Investigation Breakdown
 
@@ -302,6 +382,8 @@ Between them, the TryHackMe paths **Pre Security**, **Cyber Security 101**, **SO
 | **⚔️ Offensive Security & Recon** | • **Burp Suite**<br/>• **SQLMap**<br/>• **Hydra**<br/>• **Gobuster**<br/>• **Nmap**<br/>• **Kali Linux** | Web application security testing, HTTP proxy interception, network discovery/port scanning, credential and directory enumeration, and adversary emulation |
 | **🔍 Endpoint Forensics** | • **Volatility** | Memory image analysis and artifact recovery |
 | **📐 Detection & Security Frameworks** | • **Sigma Rules**<br/>• **MITRE ATT&CK** | Vendor-agnostic detection logic authoring and adversary Tactic, Technique & Procedure (TTP) mapping |
+| **🔍 Digital Forensics & IR** *(training labs)* | • **Volatility** · **KAPE** · **The Sleuth Kit** · **Autopsy** · **EZ Tools** · **ALEAPP**<br/>• **CAPA** · **REMnux** · **FlareVM** | Disk & memory analysis, timeline reconstruction, persistence hunting and file carving |
+| **🧭 SOC Intelligence & Detection Tooling** *(training labs)* | • **MISP** · **OpenCTI** · **CyberChef**<br/>• **YARA** · **Osquery** · **Atomic Red Team** | Threat-intelligence platforms, adversary emulation, and detection-content tooling |
 | **🖥️ Operating Systems & Platforms** | • **Windows** & **Windows Server**<br/>• **Linux environments** (including **Ubuntu** and **Debian**)<br/>• **TryHackMe** | Enterprise server/endpoint administration, forensic artifact analysis, SOC lab hosting, and hands-on investigation rooms |
 | **💻 Programming & Engineering** | • **Python**<br/>• **Java**<br/>• **C**<br/>• **Git** | Lab automation, simulations, desktop applications, and version-controlled documentation |
 
@@ -453,7 +535,7 @@ I value realistic assessments of my abilities and prefer to distinguish clearly 
 
 | 🟢 Completed Training & Programs | 🔵 Current Practical Capabilities | 🟡 Ongoing University & Math Foundations | 🟣 Future Exploration Goals |
 | :--- | :--- | :--- | :--- |
-| • NTI/ITIDA Network Security (**99.5%**, 120h)<br/>• Cisco CyberOps Associate (**92/100**)<br/>• Huawei HCIA-AI V4.0<br/>• TIPS Hindawi: Red Teaming Training<br/>• TryHackMe Pre Security, Cyber Security 101, SOC Level 1, SOC Level 2<br/>• TryHackMe Advanced Endpoint Investigations<br/>• DeepLearning.AI / Stanford Online ML and Calculus courses<br/>• DataCamp Python (Beginner, Intermediate) | • SOC lab deployment & telemetry collection (Ubuntu Elastic, Fleet, Sysmon, Winlogbeat, FortiGate)<br/>• SIEM monitoring & alert analysis (Elastic, Splunk, Wazuh)<br/>• Packet analysis (Wireshark) & endpoint forensics<br/>• Windows event analysis, Sigma rules & MITRE ATT&CK<br/>• Web security & recon basics (Burp Suite, Nmap, Kali)<br/>• Python, Java and C projects, individually and in teams | • Undergraduate CS, IT & Robotics studies at HNU<br/>• Calculus, linear algebra, derivatives & optimization for ML<br/>• Regression, classification, pattern recognition & neural network fundamentals | • AI Security & protecting AI systems<br/>• Adversarial machine learning<br/>• ML for security analytics & anomaly detection<br/>• Security of autonomous & robotic systems |
+| • NTI/ITIDA Network Security (**99.5%**, 120h)<br/>• Cisco CyberOps Associate (**92/100**)<br/>• Huawei HCIA-AI V4.0<br/>• Edrak For AI (TIPS Hindawi): Professional Penetration Testing Internship (90h)<br/>• TryHackMe Pre Security, Security 101, SOC Level 1, SOC Level 2<br/>• TryHackMe Advanced Endpoint Investigations<br/>• DeepLearning.AI / Stanford Online ML Specialization, Neural Networks and Deep Learning & Calculus courses · Cisco Learn-A-Thon 2026 Learner Achievement Award<br/>• DataCamp Python (Beginner, Intermediate) | • SOC lab deployment & telemetry collection (Ubuntu Elastic, Fleet, Sysmon, Winlogbeat, FortiGate)<br/>• SIEM monitoring & alert analysis (Elastic, Splunk, Wazuh)<br/>• Packet analysis (Wireshark) & endpoint forensics<br/>• Windows event analysis, Sigma rules & MITRE ATT&CK<br/>• Web security & recon basics (Burp Suite, Nmap, Kali)<br/>• Python, Java and C projects, individually and in teams | • Undergraduate CS, IT & Robotics studies at HNU<br/>• Calculus, linear algebra, derivatives & optimization for ML<br/>• Regression, classification, pattern recognition & neural network fundamentals | • AI Security & protecting AI systems<br/>• Adversarial machine learning<br/>• ML for security analytics & anomaly detection<br/>• Security of autonomous & robotic systems |
 
 **What I am looking for:** an internship, on-site or remote, in SOC / defensive security, AI/ML, or robotics software.
 
@@ -504,8 +586,8 @@ Completed Training & Experience:
 - NTI/ITIDA Network Security training (90h technical + 30h soft skills/freelancing) — Final Grade: 99.5%
 - Cisco CyberOps Associate training (NTI & Cisco Networking Academy) — Score: 92/100
 - Huawei HCIA-AI V4.0 training
-- TIPS Hindawi: Red Teaming Training (2 months, final project presented and passed)
-- TryHackMe: Pre Security, Cyber Security 101, SOC Level 1, SOC Level 2, Advanced Endpoint Investigations
+- Edrak For AI (TIPS Hindawi): Professional Penetration Testing Internship (90h) (2 months, final project presented and passed)
+- TryHackMe: Pre Security, Security 101, SOC Level 1, SOC Level 2, Advanced Endpoint Investigations
 - DeepLearning.AI / Stanford Online: Supervised Machine Learning (Regression and Classification); Calculus for Machine Learning and Data Science
 - DataCamp: Python (Beginner, Intermediate)
 
@@ -543,6 +625,7 @@ Everything in this repository, and what each file is for.
 | 📄 File / Directory | 🛠️ What it is |
 | :--- | :--- |
 | [`README.md`](./README.md) | This page: featured work first, the full ten-section profile below |
+| [`Antonyos_Farag_CV.pdf`](./Antonyos_Farag_CV.pdf) | One-page CV (PDF) summarising education, projects, skills and certifications |
 | [`ABOUT_ME.md`](./ABOUT_ME.md) | The same profile as one plain Markdown document, for sharing or reading offline |
 | [`AI_ASSISTANT_PROMPT.md`](./AI_ASSISTANT_PROMPT.md) | Ready-to-copy context block for AI assistants |
 | [`index.html`](./index.html) | Interactive dashboard version of this profile (light and dark, filterable) |
