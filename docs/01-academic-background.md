@@ -12,7 +12,7 @@
 
 ## 📌 Overview
 
-I am an undergraduate student in **Computer Science and Information Technology at Helwan National University (HNU) in Egypt**, specializing in **Robotics Software Engineering**, since 2024. My academic background combines computer science, robotics, intelligent systems, automation, and artificial intelligence.
+I am an undergraduate student in **Computer Science and Information Technology at Helwan National University (HNU) in Egypt**, specializing in **Robotics Software Engineering**, since 2024 (third year; 2024–2028 expected). Based in Giza, Egypt. My academic background combines computer science, robotics, intelligent systems, automation, and artificial intelligence.
 
 Throughout my university studies, I focus on understanding how core computing systems, hardware-software integration, mathematical modeling, and security principles connect to one another.
 

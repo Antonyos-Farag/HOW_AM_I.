@@ -6,7 +6,7 @@
 [![Cisco CyberOps](https://img.shields.io/badge/Cisco_CyberOps_Associate-92%2F100-0284c7?style=for-the-badge&logo=cisco&logoColor=white)](../README.md)
 [![Huawei HCIA](https://img.shields.io/badge/Huawei-HCIA--AI_V4.0-e11d48?style=for-the-badge&logo=huawei&logoColor=white)](../README.md)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-5_Paths_%C2%B7_Top_1%25-ef4444?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/AntonyosFarag)
-[![TIPS Hindawi](https://img.shields.io/badge/TIPS_Hindawi-Red_Teaming_Training-f97316?style=for-the-badge)](../README.md)
+[![Edrak For AI](https://img.shields.io/badge/Edrak_For_AI_(TIPS_Hindawi)-Pen_Test_Internship_90h-f97316?style=for-the-badge)](../README.md)
 
 </div>
 
@@ -46,13 +46,14 @@ Cybersecurity is my **primary professional direction**. I am developing practica
 | :-: | :--- | :--- | :--- |
 | **01** | **Network Security Training** | NTI / ITIDA | **90 hours** of technical training + **30 hours** of soft skills & freelancing training — **Final Grade: 99.5%** |
 | **02** | **Cisco CyberOps Associate** | NTI & Cisco Networking Academy | Security operations, monitoring, traffic analysis, and incident response — **Score: 92/100** |
-| **03** | **Huawei HCIA-AI V4.0** | Huawei Training | Artificial intelligence fundamentals and the AI landscape the certification covers — **Completed** |
+| **03** | **Huawei HCIA-AI V4.0** | Huawei Training | Artificial intelligence fundamentals and the AI landscape the certification covers — **Certificate of Completion, May 4, 2026** |
 | **04** | **SOC Level 2** | TryHackMe | Hands-on SOC operations, SIEM alert triage, log analysis, and detection workflows — **Completed** |
 | **05** | **Advanced Endpoint Investigations** | TryHackMe | File-system analysis, Windows/Linux investigations, macOS & mobile investigation concepts, memory forensics, disk-image analysis — **Completed** |
-| **06** | **TIPS Hindawi: Red Teaming Training** | TIPS Hindawi | **2 months** of red teaming and offensive methodology, with a final project presented and passed — **Completed** |
-| **07** | **Pre Security · Cyber Security 101 · SOC Level 1** | TryHackMe | The three earlier paths, completed before SOC Level 2 — **Completed** |
-| **08** | **Supervised Machine Learning · Calculus for Machine Learning** | DeepLearning.AI / Stanford Online | Regression, classification, and the calculus behind them — **Completed** |
+| **06** | **Edrak For AI (TIPS Hindawi): Professional Penetration Testing Internship** | Edrak For AI (TIPS Hindawi) | **90 hours, Sep 18 – Nov 5, 2026** — penetration testing methodology, final project presented and passed | **Completed** |
+| **07** | **Pre Security · Security 101 · SOC Level 1** | TryHackMe | The three earlier paths, completed before SOC Level 2 — **Completed** (profile: **Top 1% globally, ~rank 6,000**) |
+| **08** | **Machine Learning Specialization (3 courses) · Neural Networks and Deep Learning · Calculus for ML** | DeepLearning.AI / Stanford Online | Regression, classification, neural networks, and the calculus behind them — **Completed Nov 24 / Dec 7 / Oct 2026** |
 | **09** | **Python (Beginner, Intermediate)** | DataCamp | Language foundations used across the lab and course projects — **Completed** |
+| **10** | **Cisco Learn-A-Thon 2026** | Cisco | Learner Achievement Award — **Mar 12, 2026** |
 
 ---
 
@@ -62,7 +63,9 @@ Cybersecurity is my **primary professional direction**. I am developing practica
 | :--- | :--- |
 | **📡 Monitoring & Network Analysis** | Security monitoring, packet and traffic analysis, threat hunting, incident investigation, endpoint forensics, web security, and adversary techniques. |
 | **💽 Forensics & Endpoint Investigation** | File-system analysis, Windows and Linux investigations, macOS and mobile investigation concepts, memory forensics, disk-image analysis, and underlying technical concepts beyond simply using security tools. |
-| **⚙️ Detection Engineering & Frameworks** | Windows event analysis, **Sigma rules**, **MITRE ATT&CK**, and the relationship between **telemetry**, **attacker behavior**, and **security alerts**. |
+| **⚙️ Detection Engineering & Frameworks** | Windows event analysis, **Sigma rules**, **MITRE ATT&CK**, Cyber Kill Chain, Pyramid of Pain, and the relationship between **telemetry**, **attacker behavior**, and **security alerts**. |
+| **🧭 SOC Operations & Threat Intel** *(training labs)* | Alert triage, log monitoring, phishing and malware analysis, incident response lifecycle; **MISP**, **OpenCTI**, **CyberChef**; log analysis across Active Directory, Microsoft 365 / Entra ID and AWS. |
+| **🔬 Detection Tooling & DFIR Toolset** *(training labs)* | **YARA**, **Osquery**, **Atomic Red Team** adversary emulation; **Volatility**, **KAPE**, **The Sleuth Kit**, **Autopsy**, **EZ Tools**, **ALEAPP**, **CAPA**, **REMnux**, **FlareVM** — disk/memory analysis, timeline reconstruction, persistence hunting, file carving (NTFS, FAT32, EXT, MBR/GPT). |
 
 ---
 
